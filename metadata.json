@@ -1,0 +1,6 @@
+{
+  "name": "J.Klos Fine Jewelers - Google Maps Local Rank Grid Tracker",
+  "description": "7x7 Google Maps local search visibility grid tracking, competitor intelligence, and monthly rank analytics for J.Klos Fine Jewelers in Nolensville, TN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,13 @@
+# requirements.txt for J.Klos Fine Jewelers Google Maps Rank Tracker
+# Standard Python 3.10+ compatible
+
+requests>=2.31.0
+matplotlib>=3.8.0
+numpy>=1.26.0
+openpyxl>=3.1.2
+python-dotenv>=1.0.1
+
+# Optional — only needed if DATA_SOURCE=scraper (free Google Maps scraping
+# instead of the paid Places API). After pip install, also run:
+#   playwright install chromium
+playwright>=1.44.0
